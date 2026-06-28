@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+.ipynb_checkpoints/
+DATA/.ipynb_checkpoints/
+DATA/pdfs/.ipynb_checkpoints/
+DATA/vector_store/
+*.bin
+*.sqlite3
+*.pickle
